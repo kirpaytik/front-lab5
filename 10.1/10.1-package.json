@@ -1,0 +1,14 @@
+{
+  "name": "task-10.1-pixijs",
+  "version": "1.0.0",
+  "description": "task-10.1-pixijs",
+  "main": "10.1-script.js",
+  "scripts": {
+    "start": "node script.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pixi.js": "^8.18.1"
+  }
+}

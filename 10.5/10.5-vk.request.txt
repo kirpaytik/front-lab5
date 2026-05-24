@@ -1,0 +1,2 @@
+curl --location 'https://vk.com' \
+--header 'Cookie: remixff=0; remixlang=0; remixstlid=9069501348264635561_kZfw8YBhJtnXyw2uvvH8Gr225LpzrA4Q0ZMp9rW7Keo; remixua=-1%7C-1%7C53%7C3081933170'

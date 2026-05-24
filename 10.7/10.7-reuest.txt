@@ -1,0 +1,6 @@
+curl --location 'https://reqres.in/api/login' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "email": "eve.holt@reqres.in",
+    "password": "pistol"
+}'

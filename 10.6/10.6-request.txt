@@ -1,0 +1,4 @@
+curl --location 'https://reqres.in/api/register' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--data-urlencode 'email=eve.holt@reqres.in' \
+--data-urlencode 'password=pistol'

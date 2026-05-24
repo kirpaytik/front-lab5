@@ -1,0 +1,1 @@
+curl --location 'https://json.geoiplookup.io/'

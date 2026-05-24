@@ -1,0 +1,14 @@
+{
+  "name": "task-10.3-geoiplookup",
+  "version": "1.0.0",
+  "description": "task-10.3-geoiplookup",
+  "main": "10.3-node.js",
+  "scripts": {
+    "start": "node 10.3-node.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.16.0"
+  }
+}
